@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+reports/html-report/
+reports/test-results/
+reports/results.json
+reports/junit.xml
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/

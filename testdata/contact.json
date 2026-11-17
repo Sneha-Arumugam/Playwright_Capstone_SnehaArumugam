@@ -1,0 +1,9 @@
+{
+  "contactSubmission": {
+    "name": "QA Automation Engineer",
+    "email": "qa.engineer@example.com",
+    "subject": "Order Inquiry - Automated Test",
+    "message": "Verifying the Contact Us form submission and file attachment workflow.",
+    "attachmentFileName": "sample-attachment.txt"
+  }
+}

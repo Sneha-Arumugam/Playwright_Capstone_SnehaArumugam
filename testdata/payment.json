@@ -1,0 +1,10 @@
+{
+  "validCard": {
+    "nameOnCard": "Alex Mercer",
+    "cardNumber": "4111111111111111",
+    "cvc": "311",
+    "expiryMonth": "12",
+    "expiryYear": "2029"
+  },
+  "orderComment": "Please deliver between 9 AM and 5 PM."
+}

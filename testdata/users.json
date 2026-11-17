@@ -1,0 +1,32 @@
+{
+  "invalidLogins": [
+    {
+      "scenario": "unregistered email",
+      "email": "nonexistent.qa.user@example.com",
+      "password": "WrongPassword123!",
+      "expectedError": "Your email or password is incorrect!"
+    },
+    {
+      "scenario": "wrong password format",
+      "email": "invalid.login.test@example.com",
+      "password": "bad",
+      "expectedError": "Your email or password is incorrect!"
+    }
+  ],
+  "defaultUserProfile": {
+    "title": "Mr",
+    "firstName": "Alex",
+    "lastName": "Mercer",
+    "company": "Perficient QA",
+    "address1": "555 Maryville University Dr",
+    "address2": "Suite 500",
+    "country": "United States",
+    "state": "Missouri",
+    "city": "St. Louis",
+    "zipcode": "63141",
+    "mobileNumber": "3145550199",
+    "birthDay": "15",
+    "birthMonth": "6",
+    "birthYear": "1994"
+  }
+}

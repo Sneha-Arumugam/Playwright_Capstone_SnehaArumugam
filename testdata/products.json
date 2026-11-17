@@ -1,0 +1,28 @@
+{
+  "searchQueries": [
+    {
+      "keyword": "Top",
+      "minExpectedResults": 1
+    },
+    {
+      "keyword": "Jeans",
+      "minExpectedResults": 1
+    },
+    {
+      "keyword": "Dress",
+      "minExpectedResults": 1
+    }
+  ],
+  "cartProducts": [
+    {
+      "name": "Blue Top",
+      "unitPrice": "Rs. 500",
+      "quantity": 1
+    },
+    {
+      "name": "Men Tshirt",
+      "unitPrice": "Rs. 400",
+      "quantity": 1
+    }
+  ]
+}
